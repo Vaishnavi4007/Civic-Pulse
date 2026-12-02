@@ -78,6 +78,7 @@ Prediction labels:
 The application converts the prediction into a percentage confidence and uses it when calculating the pothole priority score.
 
 > The AI prediction is a decision-support feature. It does not replace human inspection or official public-infrastructure verification.
+> Data set - https://www.kaggle.com/code/farzadnekouei/pothole-segmentation-for-road-damage-assessment/log
 
 ## Technology Stack
 
